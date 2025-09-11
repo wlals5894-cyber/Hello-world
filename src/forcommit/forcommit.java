@@ -17,3 +17,5 @@ public class forcommit {
 	        System.out.println("두 숫자의 합: " + sum);
 	    }
 	}
+
+commit 반영됨?
